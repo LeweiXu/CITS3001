@@ -1,0 +1,8 @@
+7 10
+...x.xxx.x
+xxxx.xxx.x
+...x.xxx..
+...x.xxx.x
+.x.x.xxx..
+...x.xxx.x
+.x.x.xxx.x

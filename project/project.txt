@@ -1,0 +1,14 @@
+Student Number: 23709058    
+DOMjudge Team: Lingwei
+Problem "biggest": http://domjudge.gozz.au/team/submission/5317
+Problem "bubble": http://domjudge.gozz.au/team/submission/10373
+Problem "eating": http://domjudge.gozz.au/team/submission/5385
+Problem "falling": http://domjudge.gozz.au/team/submission/5586
+Problem "find": http://domjudge.gozz.au/team/submission/5389
+Problem "flip": http://domjudge.gozz.au/team/submission/8700
+Problem "iguana": http://domjudge.gozz.au/team/submission/5627
+Problem "juicy": not solved
+Problem "jumpy": http://domjudge.gozz.au/team/submission/6366
+Problem "land": not solved
+Problem "lost": http://domjudge.gozz.au/team/submission/5674
+Problem "loudest": http://domjudge.gozz.au/team/submission/5380
